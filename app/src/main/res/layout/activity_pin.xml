@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0A0A"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <TextView
+        android:id="@+id/pin_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:layout_marginBottom="40dp"
+        android:text="@string/pin_enter_title" />
+
+    <EditText
+        android:id="@+id/pin_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="numberPassword"
+        android:maxLength="8"
+        android:gravity="center"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#666666"
+        android:textSize="28sp"
+        android:letterSpacing="0.3"
+        android:hint="PIN"
+        android:backgroundTint="#FFFFFF"
+        android:layout_marginBottom="16dp" />
+
+    <EditText
+        android:id="@+id/pin_confirm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="numberPassword"
+        android:maxLength="8"
+        android:gravity="center"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#666666"
+        android:textSize="28sp"
+        android:letterSpacing="0.3"
+        android:hint="@string/pin_confirm_hint"
+        android:backgroundTint="#FFFFFF"
+        android:visibility="gone"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/pin_error"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FF5555"
+        android:textSize="14sp"
+        android:visibility="gone"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/pin_submit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/pin_confirm_btn"
+        android:textColor="#0A0A0A"
+        android:backgroundTint="#FFFFFF"
+        android:layout_marginTop="24dp" />
+
+</LinearLayout>

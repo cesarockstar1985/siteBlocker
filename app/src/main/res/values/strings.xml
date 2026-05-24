@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">siteBlocker</string>
+    <string name="pin_create_title">Crear PIN</string>
+    <string name="pin_enter_title">Ingresá tu PIN</string>
+    <string name="pin_confirm_hint">Confirmar PIN</string>
+    <string name="pin_confirm_btn">Confirmar</string>
+    <string name="pin_save">Guardar</string>
+    <string name="pin_too_short">El PIN debe tener al menos 4 dígitos</string>
+    <string name="pin_mismatch">Los PIN no coinciden</string>
+    <string name="pin_wrong">PIN incorrecto</string>
+    <string name="pin_created">PIN guardado</string>
+    <string name="status_on">Bloqueo activo</string>
+    <string name="status_off">Bloqueo desactivado</string>
+    <string name="protect_uninstall">Proteger desinstalación</string>
+    <string name="protect_uninstall_active">Desinstalación protegida</string>
+    <string name="device_admin_explanation">siteBlocker necesita ser administrador del dispositivo para evitar que se lo desinstale fácilmente.</string>
+</resources>

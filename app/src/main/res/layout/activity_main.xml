@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0A0A"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:layout_marginBottom="48dp" />
+
+    <TextView
+        android:id="@+id/status_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/status_off"
+        android:textColor="#888888"
+        android:textSize="16sp"
+        android:layout_marginBottom="24dp" />
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/vpn_toggle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:thumbTint="#FFFFFF"
+        android:trackTint="#444444" />
+
+    <Button
+        android:id="@+id/protect_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:text="@string/protect_uninstall"
+        android:textColor="#0A0A0A"
+        android:backgroundTint="#FFFFFF" />
+
+</LinearLayout>
